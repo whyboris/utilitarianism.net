@@ -104,8 +104,8 @@ En el capítulo siguiente se analizan más a fondo los cuatro elementos de las t
 
 ### Los clásicos
 
-- Jeremy Bentham (2017) [*An Introduction to the Principles of Morals and Legislation*](https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf), edición de Jonathan Bennett, Early Modern Texts.
-- John Stuart Mill (2005) [*Utilitarianism*](https://www.earlymoderntexts.com/assets/pdfs/mill1863.pdf), edición de Jonathan Bennett, Early Modern Texts.
+- Jeremy Bentham (2008) [*Los principios de la moral y la legislación*](https://worldcat.org/search?q=9789506202330), Buenos Aires: Claridad.
+- John Stuart Mill (2014) [*El utilitarismo*](https://worldcat.org/search?q=978-84-206-8432-1), Madrid: Alianza Editorial.
 - Henry Sidgwick (2011) [*The Methods of Ethics*](https://www.earlymoderntexts.com/assets/pdfs/sidgwick1874.pdf), edición de Jonathan Bennett, Early Modern Texts.
 
 ### Más información

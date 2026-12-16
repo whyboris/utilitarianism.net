@@ -1,7 +1,7 @@
 ---
-title: "Una introducción al utilitarismo"
+title: "Introducción al utilitarismo"
 slug: "libro-de-texto"
-book: "Una introducción al utilitarismo"
+book: "Introducción al utilitarismo"
 subtitle: "De la teoría a la práctica"
 year: " " # hack so `single.html` displays properly
 author: "Richard Yetter Chappell, Darius Meissner y William MacAskill"

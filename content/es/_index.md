@@ -8,7 +8,7 @@ description: "Utilitarismo.net es un libro de texto académico de acceso abierto
 
 <div class="homepage-center book-header">
 
-<h1 class="title"> Una introducción al utilitarismo</h1>
+<h1 class="title"> Introducción al utilitarismo</h1>
 <span class="subtitle" style="margin-bottom: 10px">De la teoría a la práctica</span>
 
 </div>
@@ -23,7 +23,7 @@ description: "Utilitarismo.net es un libro de texto académico de acceso abierto
 Los utilitaristas quieren que todas las vidas vayan lo mejor posible, contando por igual el bienestar de todos. Desde este punto de vista, lo más importante es producir las mejores consecuencias generales mejorando la vida de los seres sintientes, independientemente de su sexo, raza, nacionalidad o incluso especie.
 
 <center>
-{{< small-button url="introduccion-al-utilitarismo" text="Capítulo 1: Introducción al utilitarismo" >}}
+{{< small-button url="introduccion-al-utilitarismo/" text="Capítulo 1: Introducción al utilitarismo" >}}
 </center>
 
   </div>
@@ -65,7 +65,7 @@ La edición impresa en inglés de este libro de texto, publicada en 2024, está 
      author="Prof. Neil Sinhababu, NUS" >}}
 
 <div class="center">
-{{< small-button url="sobre-nosotros#avales" text="Ver avales académicos" inverted=true >}}
+{{< small-button url="sobre-nosotros/#avales" text="Ver avales académicos" inverted=true >}}
 </div>
 
   </div>
@@ -86,7 +86,7 @@ Por lo tanto, una preocupación clave para los utilitaristas es promover el bien
 Abordar estos problemas puede involucrar [donar generosamente a organizaciones benéficas eficaces](/actuar-conforme-al-utilitarismo/#donaciones-a-organizaciones-benéficas), [elegir una carrera profesional sobre la base de cómo ayudar a los demás lo máximo posible](/actuar-conforme-al-utilitarismo/#elección-de-carrera-profesional) y [animar a otras personas a hacer lo propio](/actuar-conforme-al-utilitarismo/#promoción).
 
 <center>
-{{< small-button url="actuar-conforme-al-utilitarismo" text="Leer: Actuar conforme al utilitarismo" >}}
+{{< small-button url="actuar-conforme-al-utilitarismo/" text="Leer: Actuar conforme al utilitarismo" >}}
 </center>
 
 </div>

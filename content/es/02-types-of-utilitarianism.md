@@ -339,11 +339,11 @@ En el capítulo siguiente se discuten argumentos a favor del utilitarismo y, de 
     Para más información sobre las sutilezas del concepto de vida "digna de ser vivida", véase John Broome (2004) [*Weighing Lives*](https://doi.org/10.1093/019924376X.001.0001), Oxford: Oxford University Press, pp. 66–68.
 
 [^11]:
-    Pero nótese que no coincide directamente con lo que Bentham y Mill entendían por utilitarismo. Por ejemplo, Bentham decía que las acciones deben evaluarse "según la tendencia" por la que aumentan o disminuyen el bienestar. Del mismo modo, Mill sostenía que "las acciones son correctas en la medida en que tienden a promover la felicidad, incorrectas en la medida en que tienden a producir lo contrario de la felicidad".
+    Pero nótese que no coincide directamente con lo que Bentham y Mill entendían por utilitarismo. Por ejemplo, Bentham decía que las acciones deben evaluarse "según la tendencia" por la que aumentan o disminuyen el bienestar. Del mismo modo, Mill sostenía que "las acciones son correctas en la medida en que tienden a promover la felicidad, incorrectas en cuanto tienden a producir lo contrario a la felicidad".
 
     Jeremy Bentham (2008) [*Los principios de la moral y la legislación*](https://worldcat.org/search?q=9789506202330), Buenos Aires: Claridad, cap. 1.
 
-    John Stuart Mill (2022) [*Utilitarianism*](https://worldcat.org/search?q=9780393441161), edición de Katarzyna de Lazari-Radek & Peter Singer, Nueva York: W.W. Norton & Company, cap. 2.
+    John Stuart Mill (2014) [*El utilitarismo*](https://worldcat.org/search?q=978-84-206-8432-1), Madrid: Alianza Editorial, cap. 2.
 
 [^12]: La censura puede concebirse como una actitud (de desaprobación moral) o como una acción (que expresa tal desaprobación). Para los utilitaristas, las acciones de censura son como cualquier otra acción, en el sentido de que solo deben realizarse si sirven para promover el bienestar. Censurar en exceso probablemente tendría malas consecuencias, porque desanimaría a la gente a intentarlo siquiera. En lugar de eso, normalmente deberíamos elogiar a las personas que dan pasos en la dirección correcta. Sobre la evaluación moral de las actitudes, véase más adelante la discusión sobre el utilitarismo global frente al híbrido.
 [^13]:

@@ -269,7 +269,7 @@ En el siguiente capítulo se analizan las implicaciones más importantes del uti
 ### Debates generales sobre la ética de la población
 
 - Gustaf S. H. Arrhenius (2000) [*Population Axiology*](https://worldcat.org/search?q=9780612499683), tesis doctoral, Universidad de Toronto.
-- Richard Yetter Chappell, Darius Meissner & William MacAskill (2023) [Ética de la población](https://www.utilitarismo.net/etica-de-la-poblacion), en Richard Yetter Chappell, Darius Meissner & William MacAskill, *Introducción al utilitarismo*, Madrid.
+- Richard Yetter Chappell, Darius Meissner & William MacAskill (2023) [Ética de la población](https://utilitarismo.net/etica-de-la-poblacion/), en Richard Yetter Chappell, Darius Meissner & William MacAskill, *Introducción al utilitarismo*, Madrid.
 - Hilary Greaves (2017) [Population axiology](https://doi.org/10.1111/phc3.12442), *Philosophy Compass*, vol. 12, pp. 1–15.
 - Derek Parfit (1984) [Part four: Future generations](https://worldcat.org/search?q=0-19-824908-X), en *Reasons and Persons*, Oxford: Clarendon Press.
 

@@ -83,7 +83,7 @@ Por último, los defensores del utilitarismo pueden simplemente aceptar que la m
 - Shelly Kagan (1984) [Does consequentialism demand too much?](https://www.jstor.org/stable/i313744), *Philosophy & Public Affairs*, vol. 13, pp. 239–254.
 - Katarzyna de Lazari-Radek & Peter Singer (2014) [*The Point of View of the Universe: Sidgwick and Contemporary Ethics*](https://doi.org/10.1093/acprof:oso/9780199603695.001.0001), Oxford: Oxford University Press, pp. 317–336.
 - Andreas Mogensen (2021) [Moral demands and the far future](https://doi.org/10.1111/phpr.12729), *Philosophy and Phenomenological Research*, vol. 103, pp. 567–585.
-- Peter Singer (1972) [Famine, affluence, and morality](https://www.jstor.org/stable/2265052), *Philosophy & Public Affairs*, vol. 1, pp. 229–243.
+- Peter Singer (2023) [Hambre, riqueza y moralidad](https://altruismoeficaz.net/articulos/hambre-riqueza-y-moralidad), *Altruismo Eficaz*, agosto.
 - David Sobel (2007) [The impotence of the demandingness objection](https://hdl.handle.net/2027/spo.3521354.0007.008), *Philosophers’ Imprint*, vol. 7, n.º 8.
 - Susan Wolf (1982) [Moral saints](https://doi.org/10.2307/2026228), *Journal of Philosophy*, vol. 79, pp. 419–439.
 
