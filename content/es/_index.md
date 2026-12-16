@@ -1,7 +1,95 @@
 ---
 title: "¿Qué es el utilitarismo?"
-description: "Utilitarismo.net es un libro de texto de acceso abierto con ensayos de invitados, guías de estudio y otros recursos"
+description: "Utilitarismo.net es un libro de texto académico de acceso abierto y revisado por pares, con ensayos de invitados, guías de estudio y otros recursos"
 ---
+
+
+<div class="dark-background" style="background: linear-gradient(180deg, #0c3b5b 0%, #236d9f 100%);">
+
+<div class="homepage-center book-header">
+
+<h1 class="title"> Introducción al utilitarismo</h1>
+<span class="subtitle" style="margin-bottom: 10px">De la teoría a la práctica</span>
+
+</div>
+
+</div>
+
+
+<div class="homepage-center homepage-important">
+
+<h2>¿Qué es el utilitarismo?</h2>
+
+Los utilitaristas quieren que todas las vidas vayan lo mejor posible, contando por igual el bienestar de todos. Desde este punto de vista, lo más importante es producir las mejores consecuencias generales mejorando la vida de los seres sintientes, independientemente de su sexo, raza, nacionalidad o incluso especie.
+
+<center>
+{{< small-button url="introduccion-al-utilitarismo/" text="Capítulo 1: Introducción al utilitarismo" >}}
+</center>
+
+  </div>
+
+<div class="dark-background">
+
+<div class="homepage-center" style="position: relative">
+
+## Presentación del libro
+
+  <div class="books books-hack">
+
+<div class="book-nudge">
+  {{< book
+    image="/img/books/utilitarianism.svg"
+    text="An Introduction to Utilitarianism (2024)"
+    link="https://hackettpublishing.com/introduction-to-utilitarianism"
+  >}}
+</div>
+
+Este **libro de texto de acceso abierto y revisado por pares** introduce el utilitarismo moderno de forma concisa y estimulante, de modo que resulta a la vez accesible para estudiantes universitarios e informativo para lectores avanzados. Evita en lo posible la jerga filosófica y proporciona definiciones cuando es necesario.
+
+La edición impresa en inglés de este libro de texto, publicada en 2024, está [disponible en Hackett Publishing](https://hackettpublishing.com/introduction-to-utilitarianism) e incluye todos los [capítulos principales del libro de texto](/libro-de-texto/) de este sitio web.
+
+  </div>
+
+{{< index-navigation >}}
+
+</div>
+
+  <div class="homepage-center two-quotes">
+
+{{< quote
+     text="Este libro de texto es la introducción perfecta al utilitarismo: exhaustiva, crítica y accesible como base para la discusión en clase o el debate público."
+     author="Prof. Philip Pettit, Princeton / ANU" >}}
+
+{{< quote
+     text="Este es un libro verdaderamente excelente… Ningún otro libro sobre el utilitarismo —y quizá ningún otro libro de ética normativa— es tan claro, exhaustivo y convincente."
+     author="Prof. Neil Sinhababu, NUS" >}}
+
+<div class="center">
+{{< small-button url="sobre-nosotros/#avales" text="Ver avales académicos" inverted=true >}}
+</div>
+
+  </div>
+
+</div>
+
+<div class="homepage-center">
+
+## Actuar conforme al utilitarismo
+
+El utilitarismo tiene importantes implicaciones sobre cómo debemos pensar en llevar una vida ética. Dado que el utilitarismo pondera el bienestar de todos por igual, implica que deberíamos hacer de la ayuda a los demás una parte muy importante de nuestras vidas.
+
+Hay muchos problemas graves en el mundo de hoy. Por desgracia, como nuestros recursos son escasos, no podemos resolver todos los problemas del mundo al mismo tiempo. Además, no todas las formas de ayudar a los demás son igualmente eficaces. Según el utilitarismo, debemos elegir cuidadosamente en qué problemas trabajar y con qué medios, basándonos en cómo podemos mejorar más las vidas, contando cada una por igual. Esto implica tomarse en serio la cuestión de cómo podemos emplear mejor nuestro tiempo y nuestro dinero para ayudar a los demás.
+
+Algunos proyectos morales parecen especialmente urgentes desde el punto de vista utilitarista, como [luchar contra la pobreza extrema](/actuar-conforme-al-utilitarismo/#salud-y-desarrollo-globales), [reducir el sufrimiento de los animales en los criaderos intensivos](/actuar-conforme-al-utilitarismo/#bienestar-animal-en-las-granjas) y, en particular, [proteger y mejorar el futuro a largo plazo](/actuar-conforme-al-utilitarismo/#reducción-del-riesgo-existencial). Las personas futuras superan con creces a las que están vivas hoy, y es posible que podamos mejorar su bienestar.
+Por lo tanto, una preocupación clave para los utilitaristas es promover el bienestar no solo de la generación actual, sino de todas las generaciones venideras.
+
+Abordar estos problemas puede involucrar [donar generosamente a organizaciones benéficas eficaces](/actuar-conforme-al-utilitarismo/#donaciones-a-organizaciones-benéficas), [elegir una carrera profesional sobre la base de cómo ayudar a los demás lo máximo posible](/actuar-conforme-al-utilitarismo/#elección-de-carrera-profesional) y [animar a otras personas a hacer lo propio](/actuar-conforme-al-utilitarismo/#promoción).
+
+<center>
+{{< small-button url="actuar-conforme-al-utilitarismo/" text="Leer: Actuar conforme al utilitarismo" >}}
+</center>
+
+</div>
 
 <div class="dark-background">
 
@@ -13,59 +101,12 @@ description: "Utilitarismo.net es un libro de texto de acceso abierto con ensayo
      link="https://altruismoeficaz.net/autores/peter-singer" >}}
 
 </div>
+
 </div>
 
 <div class="homepage-center">
 
-# ¿Qué es el utilitarismo?
-
-El _utilitarismo_ no es un único punto de vista, sino una familia de teorías éticas relacionadas. Lo que estas teorías tienen en común es que se centran en producir las mejores consecuencias para el mundo mejorando las vidas de todos los seres sintientes. El utilitarismo sostiene que debemos dar la misma consideración moral al bienestar de todos los individuos, independientemente de características como su sexo, raza, nacionalidad o aun especie.[^1]
-
-La versión original y más influyente del utilitarismo es el _utilitarismo clásico_, expresado por primera vez en los escritos de [Jeremy Bentham](https://altruismoeficaz.net/autores/jeremy-bentham) y [John Stuart Mill](https://altruismoeficaz.net/autores/john-stuart-mill). El utilitarismo clásico sostiene que lo que hace que la vida de las personas sea buena se basa en sus experiencias subjetivas conscientes. Una vida buena está llena de experiencias conscientes positivas como el placer, la felicidad y la satisfacción, mientras que una vida mala comprende muchas experiencias conscientes negativas como el sufrimiento y el dolor. El utilitarismo clásico sostiene que debemos contribuir con nuestros actos a aumentar en el mundo el total que resulta de la suma de las experiencias positivas menos las negativas.
-
-<center>
-{{< small-button url="introduccion-al-utilitarismo" text="Continuar leyendo: Introducción al utilitarismo" >}}
-</center>
-
-</div>
-
-<div class="dark-background">
-
-<div class="homepage-center">
-
-## Introducción al utilitarismo: Un libro de texto en línea
-
-Este sitio web sirve como libro de texto de introducción al utilitarismo de nivel universitario. Ofrece una introducción concisa, accesible y estimulante al utilitarismo moderno. El contenido de este sitio web pretende ser comprensible para un público amplio, evitando en lo posible la jerga filosófica y proporcionando definiciones cuando sea necesario.
-
-{{< index-navigation >}}
-
-{{< quote
-     text="Esta es la introducción perfecta al utilitarismo: exhaustiva, crítica y accesible como base para la discusión en clase o el debate público."
-     author="Philip Pettit, Princeton / ANU" >}}
-
-<center>
-{{< small-button url="sobre-nosotros#avales" text="Ver avales académicos" inverted=true >}}
-</center>
-
-</div>
-</div>
-
-<div class="homepage-center">
-
-## Actuar conforme al utilitarismo
-
-El utilitarismo tiene importantes implicaciones sobre cómo debemos pensar en llevar una vida ética. Dado que el utilitarismo pondera el bienestar de todos por igual, implica que deberíamos hacer de la ayuda a los demás una parte muy importante de nuestras vidas.
-
-Hay muchos problemas graves en el mundo de hoy. Por desgracia, como nuestros recursos son escasos, no podemos resolver todos los problemas del mundo al mismo tiempo. Además, no todas las formas de ayudar a los demás son igualmente eficaces. Según el utilitarismo, debemos elegir cuidadosamente en qué problemas trabajar y con qué medios, basándonos en cómo podemos mejorar más la vida de todos, contando a cada uno por igual. Esto implica tomarse en serio la cuestión de cómo podemos emplear mejor nuestro tiempo y nuestro dinero para ayudar a los demás.
-
-Algunos proyectos morales parecen especialmente urgentes desde el punto de vista utilitarista, como [luchar contra la pobreza extrema](/actuar-conforme-al-utilitarismo#salud-y-desarrollo-globales), [reducir el sufrimiento de los animales en los criaderos intensivos](/actuar-conforme-al-utilitarismo#bienestar-animal-en-las-granjas) y, en particular, [garantizar que el futuro a largo plazo vaya lo mejor posible](/actuar-conforme-al-utilitarismo#reducción-del-riesgo-existencial). Las personas que existirán en el futuro superan con creces a las que están vivas hoy, y es posible que podamos realizar acciones que afecten a su bienestar.
-Por lo tanto, una preocupación clave para los utilitaristas es promover el bienestar no sólo de la generación actual, sino de todas las generaciones venideras.
-
-Abordar estos problemas puede involucrar [donar generosamente a organizaciones benéficas eficaces](/actuar-conforme-al-utilitarismo#donaciones-a-organizaciones-benéficas), [elegir una carrera profesional sobre la base de cómo ayudar a los demás lo máximo posible](/actuar-conforme-al-utilitarismo#elección-de-carrera-profesional), y [animar a otras personas a hacer lo propio](/actuar-conforme-al-utilitarismo#promoción).
-
-<center>
-{{< small-button url="actuar-conforme-al-utilitarismo" text="Leer: Actuar conforme al utilitarismo" >}}
-</center>
+{{< guest-essays true >}}
 
 </div>
 
@@ -81,21 +122,26 @@ Abordar estos problemas puede involucrar [donar generosamente a organizaciones b
 
 </div>
 
+<div class="dark-background">
+
 <div class="homepage-center">
 
-{{< guest-essays true >}}
-
-<br>
-<br>
-
-## Quiénes somos
-
-Este sitio web ha sido escrito por [Richard Yetter Chappell](http://yetterchappell.net/Richard/), [Darius Meissner](https://www.linkedin.com/in/darius-meissner/), y [William MacAskill](http://www.williammacaskill.com/). Richard es profesor asociado de Filosofía en la Universidad de Miami y doctor por la Universidad de Princeton. Darius es licenciado en Filosofía, Política y Economía por la Universidad de Oxford y actualmente cursa estudios de posgrado en la Universidad de Georgetown. William es profesor asociado de Filosofía e investigador principal en el [Global Priorities Institute](https://globalprioritiesinstitute.org/) de la Universidad de Oxford.
-
-Nos enorgullece contar con el apoyo de destacados académicos, como los de las universidades de Harvard, Princeton y Nueva York.
-
-Más información [sobre nosotros](/sobre-nosotros).
+{{< quote
+     text="El sentimiento al que apela [el utilitarista] es la benevolencia generalizada, es decir, la disposición a buscar la felicidad, o… buenas consecuencias, para toda la humanidad, o quizá para todos los seres sintientes."
+     author="J.J.C. Smart" >}}
 
 </div>
 
-[^1]: Por supuesto, los individuos de distintas especies pueden diferir drásticamente en su capacidad de sufrir o prosperar: un humano o un delfín típicos pueden tener mucho más bienestar en juego que un ratón o un pollo típicos. La cuestión es que la misma cantidad de sufrimiento tiene la misma importancia, independientemente de quién lo experimente.
+</div>
+
+<div class="homepage-center">
+
+## Quiénes somos
+
+Este libro de texto de acceso abierto y revisado por pares ha sido escrito por [Richard Yetter Chappell](http://yetterchappell.net/Richard/), [Darius Meissner](https://www.linkedin.com/in/darius-meissner/) y [William MacAskill](http://www.williammacaskill.com/). Richard es profesor asociado de filosofía en la Universidad de Miami y doctor por la Universidad de Princeton. Darius es licenciado en filosofía, política y economía por la Universidad de Oxford y máster en estudios de seguridad por la Universidad de Georgetown. William es profesor asociado de filosofía e investigador principal en el [Global Priorities Institute](https://globalprioritiesinstitute.org/) de la Universidad de Oxford.
+
+Nos enorgullece contar con el [apoyo](/sobre-nosotros/#avales) de destacados académicos, como los de las universidades de Harvard, Princeton y Nueva York.
+
+Más información [sobre nosotros](/sobre-nosotros/).
+
+</div>

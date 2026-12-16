@@ -4,26 +4,29 @@ slug: "sobre-nosotros"
 date: 2023-01-29
 draft: false
 weight: 1
+description: "Sobre Utilitarismo.net: un libro de texto de introducción al utilitarismo que ofrece una introducción concisa, accesible y estimulante al utilitarismo moderno."
 hidepdf: true
 ---
 
 ## Nuestro propósito
 
-Este sitio web constituye un libro de texto de introducción al utilitarismo de nivel universitario. Ofrece una introducción concisa, accesible y estimulante al utilitarismo moderno. Su contenido pretende ser comprensible para un público amplio, evitando en lo posible la jerga filosófica y proporcionando definiciones cuando sea necesario.
+Este **libro de texto de acceso abierto y revisado por pares** introduce el utilitarismo moderno de forma concisa y estimulante, de modo que resulta a la vez accesible para estudiantes universitarios e informativo para lectores avanzados. Con el fin de que sea comprensible para un público amplio, evita en lo posible la jerga filosófica y proporciona definiciones cuando es necesario.
+
+Publicada en octubre de 2024, la edición impresa en inglés de este libro de texto está [disponible en Hackett Publishing](https://hackettpublishing.com/introduction-to-utilitarianism) e incluye todos los [capítulos principales del libro de texto](/libro-de-texto/) de este sitio web.
 
 ## Quiénes somos
 
-El sitio web ha sido escrito en colaboración por [Richard Yetter Chappell](http://yetterchappell.net/Richard/), [Darius Meissner](https://www.linkedin.com/in/darius-meissner/), y [William MacAskill](http://www.williammacaskill.com/).
+Este libro de texto ha sido escrito en colaboración por [Richard Yetter Chappell](http://yetterchappell.net/Richard/), [Darius Meissner](https://www.linkedin.com/in/darius-meissner/) y [William MacAskill](http://www.williammacaskill.com/).
 
-- Richard es profesor asociado de Filosofía en la Universidad de Miami. Es autor de {{< cite -Chappell2021ParfitEthics >}} y se doctoró por la Universidad de Princeton en 2012. Richard también escribe _[Good Thoughts](https://rychappell.substack.com/)_, un blog sobre consecuencialismo en la teoría y la práctica, al que puedes suscribirte para recibir actualizaciones sobre utilitarismo.net (y temas relacionados).
+- Richard es profesor asociado de filosofía en la Universidad de Miami. Es autor de [*Parfit’s Ethics*](https://worldcat.org/search?q=978-1-108-73053-2) y se doctoró por la Universidad de Princeton en 2012. Richard también escribe _[Good Thoughts](https://www.goodthoughts.blog/)_, un blog sobre consecuencialismo en la teoría y la práctica, al que puedes suscribirte para recibir actualizaciones sobre utilitarismo.net (y temas relacionados).
 - Darius es especialista en política de tecnologías emergentes y reside en Washington, DC. Es máster en estudios de seguridad por la Universidad de Georgetown y licenciado en filosofía, política y economía por la Universidad de Oxford.
-- William es profesor asociado de filosofía e investigador principal en el [Global Priorities Institute](https://globalprioritiesinstitute.org/) de la Universidad de Oxford. Es autor de {{< cite -MacAskill2015DoingGoodBetter >}} y {{< cite -MacAskill2022WhatWeOwe >}}
+- William es profesor asociado de filosofía e investigador principal en el [Global Priorities Institute](https://globalprioritiesinstitute.org/) de la Universidad de Oxford. Es autor de [*Doing Good Better*](https://worldcat.org/search?q=978-1-59240-966-2) y [*Lo que le debemos al futuro*](https://worldcat.org/search?q=978-8423436071).
 
 Agradecemos a Boris Yakubchik —y anteriormente a James Aung— por el diseño y el mantenimiento del sitio web.
 
-Las personas que han contribuido a este sitio web con revisiones y sugerencias son demasiadas para ser mencionadas aquí, pero les estamos agradecidos a todas ellas. Merecen una mención especial Bella Forristal, Tomi Francis, Georgiana Gilgallon, Johan Gustafsson, Lucy Hampton, Stefan Schubert, Neil Sinhababu y Pablo Stafforini, por sus numerosos y detallados comentarios.
+Las personas que han contribuido a este libro de texto con revisiones y sugerencias son demasiadas para ser mencionadas aquí, pero les estamos agradecidos a todas ellas. Merecen una mención especial Bella Forristal, Tomi Francis, Georgiana Gilgallon, Johan Gustafsson, Lucy Hampton, Stefan Schubert, Neil Sinhababu y Pablo Stafforini, por sus numerosos y detallados comentarios.
 
-Para contactarte con nosotros, puedes escribirnos a contact[at]utilitarianism.net
+Puedes ponerte en contacto con nosotros en contact[at]utilitarianism.net.
 
 ## Avales
 
@@ -69,7 +72,7 @@ Para contactarte con nosotros, puedes escribirnos a contact[at]utilitarianism.ne
      image="/img/about/Philip-Pettit.jpg"
      text="Philip Pettit" >}}
 
-"Esta introducción al utilitarismo es perfecta como base para la discusión en clase o el debate público: exhaustiva, crítica y accesible."
+"Esta es la introducción perfecta al utilitarismo: exhaustiva, crítica y accesible como base para la discusión en clase o el debate público."
 
 {{< prof
      name="Philip Pettit"
@@ -84,7 +87,7 @@ Para contactarte con nosotros, puedes escribirnos a contact[at]utilitarianism.ne
      credit="Alletta Vaandering"
      text="Peter Singer" >}}
 
-"Utilitarismo.net" es el lugar al que acudir para acceder a explicaciones claras, completas y ecuánimes sobre el significado del utilitarismo, los argumentos a su favor, las principales objeciones, cuestiones especiales como la ética de la población y lo que implica vivir como un utilitarista. También descubrirás pensadores que desconocías, como Susanna Newcome, la primera utilitarista. Lo recomiendo a todos mis alumnos interesados en la ética normativa."
+"Utilitarismo.net es el lugar al que acudir para acceder a explicaciones claras, completas y ecuánimes sobre el significado del utilitarismo, los argumentos a su favor, las principales objeciones, cuestiones especiales como la ética de la población y lo que implica vivir como un utilitarista. También descubrirás pensadores que desconocías, como Susanna Newcome, una de las primeras utilitaristas. Lo recomiendo a todos mis alumnos interesados en la ética normativa."
 
 {{< prof
      name="Peter Singer"
@@ -93,7 +96,7 @@ Para contactarte con nosotros, puedes escribirnos a contact[at]utilitarianism.ne
 
 ---
 
-Este sitio web fue lanzado desde [Queen's Lane Coffee House](http://www.qlcoffeehouse.com/) en Oxford, donde [Jeremy Bentham](https://altruismoeficaz.net/autores/jeremy-bentham) descubrió por primera vez el utilitarismo:
+Este libro de texto fue lanzado desde [Queen's Lane Coffee House](http://www.qlcoffeehouse.com/) en Oxford, donde [Jeremy Bentham](https://altruismoeficaz.net/autores/jeremy-bentham) descubrió por primera vez el utilitarismo:
 
 ![Queen's Lane Coffee House](/img/about/Queens-Lane-Coffee-House.jpg "Queen's Lane Coffee House")
 
@@ -103,6 +106,6 @@ Este sitio web fue lanzado desde [Queen's Lane Coffee House](http://www.qlcoffee
 >
 > Fue a partir de ese panfleto y de esta frase que se determinaron \[mis\] principios sobre el tema de la moral tanto pública como privada. Fue de ese panfleto y de esa página de donde \[extraje\] la frase cuyas palabras e importancia han sido tan ampliamente difundidas por el mundo civilizado. Al verla \[grité\] en una suerte de éxtasis interior, como Arquímedes al descubrir el principio fundamental de la hidrostática, *¡Eureka!*
 
-\- {{< cite Bentham2002DeontologyTogetherTable >}}
+\- Jeremy Bentham (1983) [*Deontology: Together with a Table of the Springs of Action and the Article on Utilitarianism*](https://worldcat.org/search?q=978-0-19-822609-3), edición de Amnon Goldworth, Oxford: Clarendon Press.
 
 </div>
